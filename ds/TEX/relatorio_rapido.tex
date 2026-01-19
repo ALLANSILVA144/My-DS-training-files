@@ -1,0 +1,90 @@
+\documentclass[12pt,a4paper]{article}
+
+% Idioma e codificação
+\usepackage[brazil]{babel}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage{lipsum}
+% Fonte
+\usepackage{mathptmx}
+
+% Margens ABNT
+\usepackage[
+  left=3cm,
+  right=2cm,
+  top=3cm,
+  bottom=2cm
+]{geometry}
+
+% Espaçamento
+\usepackage{setspace}
+\onehalfspacing%
+
+% Parágrafo
+\setlength{\parindent}{1.25cm}
+\setlength{\parskip}{0pt}
+
+% Justificação
+\usepackage{ragged2e}
+\justifying%
+% Títulos
+\usepackage{titlesec}
+\titleformat{\section}
+  {\normalfont\bfseries}
+  {\thesection}
+  {1em}
+  {}
+
+\titleformat{\subsection}
+  {\normalfont\bfseries}
+  {\thesubsection}
+  {1em}
+  {}
+
+\begin{document}
+
+\begin{center}
+\textbf{TÍTULO DO TRABALHO}
+
+\vspace{1cm}
+
+Nome do Autor
+
+\vspace{1cm}
+
+Instituição
+
+\vspace{1cm}
+
+Cidade --- Ano
+\end{center}
+
+\newpage
+
+\section{Introdução}
+
+Este trabalho tem como objetivo apresentar um exemplo de formatação de texto
+segundo as normas da Associação Brasileira de Normas Técnicas (ABNT),
+utilizando exclusivamente a classe \texttt{article} do \LaTeX.
+
+O texto deve ser escrito em fonte tamanho 12, com espaçamento de 1,5 entre
+linhas e parágrafo com recuo de 1,25 cm na primeira linha.
+
+\section{Desenvolvimento}
+
+O desenvolvimento deve conter fundamentação teórica, metodologia,
+resultados e discussões, conforme a natureza do trabalho acadêmico.
+
+\lipsum[]
+
+\subsection{Exemplo de subseção}
+
+As subseções seguem numeração progressiva e devem ser destacadas em negrito,
+sem ponto final.
+
+\section{Conclusão}
+
+A utilização da classe \texttt{article}, embora exija maior configuração
+manual, permite total controle da formatação conforme as normas da ABNT\@.
+
+\end{document}

@@ -1,0 +1,24 @@
+{
+    "sqltools.connections": [
+        {
+            "previewLimit": 50,
+            "driver": "SQLite",
+            "database": "producao.db",
+            "name": "database-first"
+        },
+        {
+            "previewLimit": 50,
+            "driver": "SQLite",
+            "name": "Producao",
+            "database": "producao.db"
+        },
+        {
+            "previewLimit": 1000,
+            "driver": "SQLite",
+            "name": "SqlIte - Produção",
+            "group": "Engprod",
+            "database": "SqlLite_Producao"
+        }
+    ],
+    "sqltools.useNodeRuntime": true
+}
